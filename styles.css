@@ -1,0 +1,36 @@
+#page-header {
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 15px;
+    background-color: pink;
+}
+#recipe-title {
+    text-align: center;
+    color: gray;
+}
+#ingredients-section {
+    text-align: center;
+}
+#instructions-section {
+    text-align: center;
+}
+#page-footer {
+    border: 1px black solid;
+    background-color: pink;
+    padding: 10px;
+    text-align: center;
+}
+.essential {
+    font-weight: bold;
+    color: darkred;
+}
+.important {
+    background-color: indianred;
+    padding: 5px;
+}
+.note {
+    border: 1px darkred;
+}
+.warning {
+    color: darkred;
+}
